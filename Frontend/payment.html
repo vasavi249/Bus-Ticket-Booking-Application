@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar glass">
+        <a href="index.html" class="nav-brand">BusBooking</a>
+    </nav>
+    <div class="form-container glass">
+        <h2 style="margin-bottom: 2rem;">Payment gateway</h2>
+        <div style="text-align: center; margin-bottom: 2rem;">
+            <h3>Amount to Pay: ₹1200</h3>
+        </div>
+        <form action="history.html" method="GET">
+            <div class="form-group">
+                <label>Payment Method</label>
+                <select class="form-control" required style="background: rgba(0,0,0,0.5);">
+                    <option value="UPI">UPI</option>
+                    <option value="Credit Card">Credit Card</option>
+                    <option value="Debit Card">Debit Card</option>
+                    <option value="Net Banking">Net Banking</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; background: var(--secondary-color);">Pay Securely</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar glass">
+        <a href="index.html" class="nav-brand">BusBooking</a>
+        <ul class="nav-links">
+            <li><a href="passenger_dashboard.html">Dashboard</a></li>
+            <li><a href="#" id="logoutBtn">Logout</a></li>
+        </ul>
+    </nav>
+    <div style="padding: 2rem 5%;">
+        <h2>My Booking History</h2>
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Bus</th>
+                    <th>Route</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#401</td>
+                    <td>Orange Travels</td>
+                    <td>Hyd -> Blr</td>
+                    <td>2026-08-15</td>
+                    <td><span class="badge badge-success">Confirmed</span></td>
+                    <td><button class="btn" style="padding: 0.3rem 0.6rem; background: var(--primary-color); color: white;">Cancel</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

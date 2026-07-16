@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar glass">
+        <a href="index.html" class="nav-brand">BusBooking Admin</a>
+        <ul class="nav-links">
+            <li><a href="#">Buses</a></li>
+            <li><a href="#">Routes</a></li>
+            <li><a href="#">Bookings</a></li>
+            <li><a href="#">Logout</a></li>
+        </ul>
+    </nav>
+    <div style="padding: 2rem 5%;">
+        <h2>Admin Overview</h2>
+        <div class="dashboard-grid">
+            <div class="stat-card glass">
+                <h3>Total Passengers</h3>
+                <div class="value">120</div>
+            </div>
+            <div class="stat-card glass">
+                <h3>Total Buses</h3>
+                <div class="value">45</div>
+            </div>
+            <div class="stat-card glass">
+                <h3>Total Revenue</h3>
+                <div class="value">₹45,000</div>
+            </div>
+        </div>
+        
+        <div style="margin-top: 3rem;">
+            <h3>Recent Bookings</h3>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Passenger Name</th>
+                        <th>Bus</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#401</td>
+                        <td>Rahul Sharma</td>
+                        <td>Orange Travels</td>
+                        <td><span class="badge badge-success">Confirmed</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

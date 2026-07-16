@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Ticket Booking - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar glass">
+        <a href="index.html" class="nav-brand">BusBooking</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html" class="btn btn-primary">Sign Up</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero-search">
+        <h1>Book Your Next <span>Journey</span></h1>
+        <form class="search-bar glass" action="buses.html" method="GET">
+            <input type="text" name="source" class="form-control" placeholder="Leaving from (e.g. Hyderabad)" required style="flex: 1; min-width: 200px;">
+            <input type="text" name="destination" class="form-control" placeholder="Going to (e.g. Bangalore)" required style="flex: 1; min-width: 200px;">
+            <input type="date" name="date" class="form-control" required style="flex: 1; min-width: 150px;">
+            <button type="submit" class="btn btn-primary">Search Buses</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

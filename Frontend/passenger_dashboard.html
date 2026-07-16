@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passenger Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar glass">
+        <a href="index.html" class="nav-brand">BusBooking</a>
+        <ul class="nav-links">
+            <li><a href="buses.html">Book Ticket</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="#" id="logoutBtn">Logout</a></li>
+        </ul>
+    </nav>
+    <div style="padding: 2rem 5%;">
+        <h2>My Dashboard</h2>
+        <div class="dashboard-grid">
+            <div class="stat-card glass">
+                <h3>Total Bookings</h3>
+                <div class="value">0</div>
+            </div>
+            <div class="stat-card glass">
+                <h3>Upcoming Trips</h3>
+                <div class="value">0</div>
+            </div>
+            <div class="stat-card glass">
+                <h3>Completed Trips</h3>
+                <div class="value">0</div>
+            </div>
+            <div class="stat-card glass">
+                <h3>Cancelled Tickets</h3>
+                <div class="value">0</div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

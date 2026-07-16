@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar glass">
+        <a href="index.html" class="nav-brand">BusBooking</a>
+    </nav>
+    <div class="form-container glass">
+        <h2 style="margin-bottom: 2rem;">Confirm Passenger Details</h2>
+        <form action="payment.html" method="GET">
+            <div class="form-group">
+                <label>Passenger Name</label>
+                <input type="text" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label>Age</label>
+                <input type="number" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label>Select Seat</label>
+                <select class="form-control" required style="background: rgba(0,0,0,0.5);">
+                    <option value="A1">A1</option>
+                    <option value="A2">A2</option>
+                    <option value="A3">A3</option>
+                </select>
+            </div>
+            
+            <div style="margin: 2rem 0; padding: 1rem; border: 1px dashed var(--primary-color);">
+                <h4>Ticket Summary</h4>
+                <p>Route: Hyderabad to Bangalore</p>
+                <p>Bus: Orange Travels</p>
+                <p>Total Fare: ₹1200</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm & Pay</button>
+        </form>
+    </div>
+</body>
+</html>
